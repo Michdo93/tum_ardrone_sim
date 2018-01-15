@@ -7,6 +7,7 @@
 
   <!-- Spawn simulated quadrotor uav -->
   <include file="$(find cvg_sim_gazebo)/launch/spawn_quadrotor.launch" >
+    <arg name="y" value="-2"/>
     <arg name="model" value="$(find cvg_sim_gazebo)/urdf/quadrotor_sensors.urdf.xacro"/> 
   </include>
 </launch>
