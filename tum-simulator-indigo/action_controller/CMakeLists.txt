@@ -46,6 +46,7 @@ include_directories(include)
 
 # add_library(action_controller src/actionController.cpp)
 add_executable(action_controller src/actionController.cpp)
+add_dependencies(action_controller ${catkin_EXPORTED_TARGETS})
 target_link_libraries(action_controller ${catkin_LIBRARIES} ${CMAKE_THREAD_LIBS_INIT})
 
 
