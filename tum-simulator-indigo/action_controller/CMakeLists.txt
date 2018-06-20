@@ -48,6 +48,7 @@ include_directories(include)
 add_executable(action_controller src/actionController.cpp)
 add_dependencies(action_controller ${catkin_EXPORTED_TARGETS})
 target_link_libraries(action_controller ${catkin_LIBRARIES} ${CMAKE_THREAD_LIBS_INIT})
+add_dependencies(action_controller action_controller_generate_messages_cpp)
 
 
 #install(TARGETS action_controller LIBRARY DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION})
